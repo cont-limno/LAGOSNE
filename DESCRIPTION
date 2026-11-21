@@ -47,3 +47,4 @@ RoxygenNote: 7.3.3
 VignetteBuilder: R.rsp,
     knitr
 Language: en-US
+Config/runiverse/noindex: true
